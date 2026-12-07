@@ -325,7 +325,7 @@ function renderClases(programa) {
 }
 
 function renderDashboard(estudiante) {
-  const programa = estudiante.tipo_programa || 'neuroclick';
+  const programa = String(estudiante.tipo_programa || 'neuroclick').trim().toLowerCase();
   const data = PROGRAMAS[programa];
   const label = data ? data.label : 'NeuroClick 2026';
 
