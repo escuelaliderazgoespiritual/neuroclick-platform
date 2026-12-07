@@ -490,7 +490,7 @@ function vidsEl(c){
     h.onclick=tg; h.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();tg();}};
     w.appendChild(h); w.appendChild(slot); box.appendChild(w);
   });
-  var a=document.createElement("a"); a.className="dl"; a.target="_blank"; a.rel="noopener"; a.href=VBASE+"material/Cuaderno_Clase"+c.n+".pdf"; a.textContent="Material descargable: Cuaderno de la Clase "+c.n+" (PDF)";
+  var a=document.createElement("a"); a.className="dl"; a.target="_blank"; a.rel="noopener"; a.href=VBASE+"Material/Cuaderno_Clase"+c.n+".pdf"; a.textContent="Material descargable: Cuaderno de la Clase "+c.n+" (PDF)";
   box.appendChild(a); return box;
 }
 function renderClass(c){
